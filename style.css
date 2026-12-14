@@ -1,0 +1,56 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #43cea2, #185a9d);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background: white;
+    padding: 35px;
+    width: 420px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+    color: #185a9d;
+}
+
+.flashcard {
+    background: #f2f2f2;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    min-height: 100px;
+}
+
+#question {
+    color: #333;
+}
+
+#answer {
+    color: #185a9d;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+button {
+    background: #185a9d;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #43cea2;
+    color: black;
+}
